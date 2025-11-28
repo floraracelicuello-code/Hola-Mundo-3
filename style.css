@@ -1,0 +1,65 @@
+body {
+    background-image: url("Fondo Pokemon 2.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    cursor: url(Cursor\ Normal.png) 0 0, auto;
+}
+
+a:hover,
+iframe:hover,
+img:hover {
+    cursor: url("cursor-pokemon.png"), pointer;
+}
+
+h1{
+    text-align: center;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: auto;
+}
+
+.gif1 {
+    width: 100px;
+    height: 100px;
+}
+
+.gif2 {
+    width: 100px;
+    height: 100px;
+}
+
+.gif3 {
+    width: 130px;
+    height: 130px;
+}
+
+.gif4 {
+    width: 100px;
+    height: 100px;
+}
+
+.video1 {
+    width: 950px;
+    height: 500px;
+    border-radius: 20px;
+}
+
+.video2 {
+    width: 950px;
+    height: 500px;
+    border-radius: 20px;
+}
+
+.video3 {
+    width: 950px;
+    height: 500px;
+    border-radius: 20px;
+}
